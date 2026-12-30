@@ -1,5 +1,5 @@
 <a href="https://folio-laksh.vercel.app/">
-  <img src="./assets/banner.svg" width="100%" alt="Lakshmidhar N — AI/ML Engineer · Full-Stack Builder" />
+  <img src="./assets/banner.svg" width="100%" alt="LAKSHMIDHAR N — AI/ML Engineer · Full-Stack Builder" />
 </a>
 
 <p align="center">
